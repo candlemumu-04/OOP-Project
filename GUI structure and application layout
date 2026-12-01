@@ -1,75 +1,42 @@
-package birth;
+package github;
+import javax.swing.*;
+import java.awt.*;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
 
-	import javax.swing.*;
-	import java.awt.*;
-	import java.time.LocalDate;
-	import java.time.Month;
-	import java.time.format.DateTimeFormatter;
+public class BirthProfile {
 
-	public class BirthProfile extends JFrame {
+    static JTextField dateField;
+    static JLabel zodiacLabel;
+    static JLabel flowerImageLabel;
+    static JLabel flowerNameLabel;
+    static JLabel meaningLabel;
 
-	    private JTextField dateField;
-	    private JLabel resultLabel;
-	    private JLabel flowerLabel;
-	    private JLabel imageLabel;
+    public static void main(String[] args) {
 
-	    public BirthProfile() {
+        // Create the window
 
-	        setTitle("Birth Profile Application");
-	        setSize(500, 600);
-	        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-	        setLocationRelativeTo(null);
-	        setLayout(new BorderLayout(10, 10));
+        JFrame frame = new JFrame("Birth Profile");
 
-	        JLabel heading = new JLabel(
-	                "Birth Profile Application",
-	                SwingConstants.CENTER
-	        );
-	        heading.setFont(new Font("Arial", Font.BOLD, 24));
-	        heading.setBorder(BorderFactory.createEmptyBorder(20, 10, 10, 10));
+        frame.setSize(500, 700);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setLocationRelativeTo(null);
 
-	        add(heading, BorderLayout.NORTH);
+        // Create main panel
 
-	        JPanel centerPanel = new JPanel();
-	        centerPanel.setLayout(new BoxLayout(centerPanel, BoxLayout.Y_AXIS));
-	        centerPanel.setBorder(BorderFactory.createEmptyBorder(10, 25, 20, 25));
+        JPanel mainPanel = new JPanel();
+        mainPanel.setBackground(Color.BLACK);
+        mainPanel.setLayout(
+                new BoxLayout(mainPanel, BoxLayout.Y_AXIS)
+        );
 
-	        JLabel instructionLabel = new JLabel("Enter your date of birth (dd-MM-yyyy):");
-	        instructionLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+        // Title
 
-	        dateField = new JTextField();
-	        dateField.setMaximumSize(new Dimension(250, 35));
-	        dateField.setFont(new Font("Arial", Font.PLAIN, 16));
+        JLabel title = new JLabel("BIRTH PROFILE");
+        title.setForeground(Color.WHITE);
+        title.setFont(new Font("Serif", Font.BOLD, 28));
+        title.setAlignmentX(Component.CENTER_ALIGNMENT);
 
-	        JButton searchButton = new JButton("Show My Birth Profile");
-	        searchButton.setAlignmentX(Component.CENTER_ALIGNMENT);
-
-	        resultLabel = new JLabel("Your birth details will appear here.");
-	        resultLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
-	        resultLabel.setFont(new Font("Arial", Font.PLAIN, 16));
-
-	        flowerLabel = new JLabel("");
-	        flowerLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
-	        flowerLabel.setFont(new Font("Arial", Font.BOLD, 18));
-
-	        imageLabel = new JLabel();
-	        imageLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
-
-	        centerPanel.add(instructionLabel);
-	        centerPanel.add(Box.createVerticalStrut(10));
-	        centerPanel.add(dateField);
-	        centerPanel.add(Box.createVerticalStrut(15));
-	        centerPanel.add(searchButton);
-	        centerPanel.add(Box.createVerticalStrut(25));
-	        centerPanel.add(resultLabel);
-	        centerPanel.add(Box.createVerticalStrut(10));
-	        centerPanel.add(flowerLabel);
-	        centerPanel.add(Box.createVerticalStrut(15));
-	        centerPanel.add(imageLabel);
-
-	        add(centerPanel, BorderLayout.CENTER);
-
-	        searchButton.addActionListener(e -> showBirthProfile());
-
-	        setVisible(true);
-	    }
+        mainPanel.add(Box.createVerticalStrut(25));
+        mainPanel.add(title);
