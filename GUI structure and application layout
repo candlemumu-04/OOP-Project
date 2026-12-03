@@ -40,3 +40,41 @@ public class BirthProfile {
 
         mainPanel.add(Box.createVerticalStrut(25));
         mainPanel.add(title);
+
+        // Date instruction
+        JLabel dateText = new JLabel(
+                "Enter your date of birth (DD/MM/YYYY)"
+        );
+        dateText.setForeground(Color.LIGHT_GRAY);
+        dateText.setFont(new Font("Arial", Font.PLAIN, 14));
+        dateText.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(10));
+        mainPanel.add(dateText);
+
+         // Date input
+        dateField = new JTextField();
+        dateField.setFont(new Font("Arial", Font.PLAIN, 16));
+        dateField.setHorizontalAlignment(JTextField.CENTER);
+        dateField.setMaximumSize(new Dimension(200, 35));
+        dateField.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(dateField);
+
+        // Button
+        JButton findButton = new JButton("Find My Profile");
+        findButton.setFont(new Font("Arial", Font.BOLD, 14));
+        findButton.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(10));
+        mainPanel.add(findButton);
+
+        // Zodiac label
+        zodiacLabel = new JLabel("ZODIAC SIGN");
+        zodiacLabel.setForeground(Color.WHITE);
+        zodiacLabel.setFont(new Font("Serif", Font.BOLD, 20));
+        zodiacLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(25));
+        mainPanel.add(zodiacLabel);
