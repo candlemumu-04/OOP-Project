@@ -78,3 +78,38 @@ public class BirthProfile {
 
         mainPanel.add(Box.createVerticalStrut(25));
         mainPanel.add(zodiacLabel);
+
+        // Flower image
+        flowerImageLabel = new JLabel();
+        flowerImageLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(15));
+        mainPanel.add(flowerImageLabel);
+
+        // Flower name
+        flowerNameLabel = new JLabel("BIRTH FLOWER");
+        flowerNameLabel.setForeground(Color.WHITE);
+        flowerNameLabel.setFont(new Font("Serif", Font.BOLD, 25));
+        flowerNameLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(15));
+        mainPanel.add(flowerNameLabel);
+
+        // Flower meaning
+        meaningLabel = new JLabel("FLOWER MEANING");
+        meaningLabel.setForeground(Color.LIGHT_GRAY);
+        meaningLabel.setFont(new Font("Serif", Font.ITALIC, 18));
+        meaningLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        mainPanel.add(Box.createVerticalStrut(8));
+        mainPanel.add(meaningLabel);
+
+        // Button action
+        findButton.addActionListener(e -> findProfile());
+
+        // Add panel to window
+        frame.add(mainPanel);
+
+        // Show window
+        frame.setVisible(true);
+    }
