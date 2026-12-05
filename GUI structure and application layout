@@ -71,6 +71,7 @@ public class BirthProfile {
         mainPanel.add(findButton);
 
         // Zodiac label
+
         zodiacLabel = new JLabel("ZODIAC SIGN");
         zodiacLabel.setForeground(Color.WHITE);
         zodiacLabel.setFont(new Font("Serif", Font.BOLD, 20));
@@ -80,6 +81,7 @@ public class BirthProfile {
         mainPanel.add(zodiacLabel);
 
         // Flower image
+
         flowerImageLabel = new JLabel();
         flowerImageLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -87,6 +89,7 @@ public class BirthProfile {
         mainPanel.add(flowerImageLabel);
 
         // Flower name
+
         flowerNameLabel = new JLabel("BIRTH FLOWER");
         flowerNameLabel.setForeground(Color.WHITE);
         flowerNameLabel.setFont(new Font("Serif", Font.BOLD, 25));
@@ -96,6 +99,7 @@ public class BirthProfile {
         mainPanel.add(flowerNameLabel);
 
         // Flower meaning
+
         meaningLabel = new JLabel("FLOWER MEANING");
         meaningLabel.setForeground(Color.LIGHT_GRAY);
         meaningLabel.setFont(new Font("Serif", Font.ITALIC, 18));
@@ -105,6 +109,7 @@ public class BirthProfile {
         mainPanel.add(meaningLabel);
 
         // Button action
+
         findButton.addActionListener(e -> findProfile());
 
         // Add panel to window
@@ -153,6 +158,7 @@ public class BirthProfile {
     }
 
     // Find zodiac sign
+
     public static String getZodiac(int day, int month) {
 
         if ((month == 3 && day >= 21) ||
@@ -215,3 +221,85 @@ public class BirthProfile {
             return "PISCES";
         }
     }
+ // Find birth flower
+
+    public static String getFlower(int month) {
+
+        if (month == 1) {
+            return "CARNATION";
+
+        } else if (month == 2) {
+            return "VIOLET";
+
+        } else if (month == 3) {
+            return "DAFFODIL";
+
+        } else if (month == 4) {
+            return "SWEET PEA";
+
+        } else if (month == 5) {
+            return "LILY OF THE VALLEY";
+
+        } else if (month == 6) {
+            return "ROSE";
+ } else if (month == 7) {
+            return "LARKSPUR";
+
+        } else if (month == 8) {
+            return "GLADIOLUS";
+
+        } else if (month == 9) {
+            return "ASTER";
+
+        } else if (month == 10) {
+            return "MARIGOLD";
+
+        } else if (month == 11) {
+            return "CHRYSANTHEMUM";
+
+        } else {
+            return "HOLLY";
+        }
+    }
+ // Find flower meaning
+
+    public static String getMeaning(int month) {
+
+        if (month == 1) {
+            return "Affection";
+
+        } else if (month == 2) {
+            return "Quiet devotion";
+
+        } else if (month == 3) {
+            return "New beginnings";
+
+        } else if (month == 4) {
+            return "Gratitude";
+
+        } else if (month == 5) {
+            return "Return of happiness";
+
+        } else if (month == 6) {
+            return "Love and beauty";
+
+        } else if (month == 7) {
+            return "Cheerful spirit";
+
+        } else if (month == 8) {
+   return "Strength of character";
+
+        } else if (month == 9) {
+            return "Wise and patient love";
+
+        } else if (month == 10) {
+            return "Joy and remembrance";
+
+        } else if (month == 11) {
+            return "Lasting friendship";
+
+        } else {
+            return "Protection and goodwill";
+        }
+    }
+
