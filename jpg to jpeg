@@ -309,40 +309,40 @@ public class BirthProfile {
         String imageName;
 
         if (month == 1) {
-            imageName = "January.jpg";
+            imageName = "January.jpeg";
 
         } else if (month == 2) {
-            imageName = "February.jpg";
+            imageName = "February.jpeg";
 
         } else if (month == 3) {
-            imageName = "March.jpg";
+            imageName = "March.jpeg";
 
         } else if (month == 4) {
-            imageName = "April.jpg";
+            imageName = "April.jpeg";
 
         } else if (month == 5) {
-            imageName = "May.jpg";
+            imageName = "May.jpeg";
 
         } else if (month == 6) {
-            imageName = "June.jpg";
+            imageName = "June.jpeg";
 
         } else if (month == 7) {
-            imageName = "July.jpg";
+            imageName = "July.jpeg";
 
         } else if (month == 8) {
-            imageName = "August.jpg";
+            imageName = "August.jpeg";
 
         } else if (month == 9) {
-            imageName = "September.jpg";
+            imageName = "September.jpeg";
 
         } else if (month == 10) {
-            imageName = "October.jpg";
+            imageName = "October.jpeg";
 
         } else if (month == 11) {
-            imageName = "November.jpg";
+            imageName = "November.jpeg";
 
         } else {
-            imageName = "December.jpg";
+            imageName = "December.jpeg";
         }
 
         // Load image
