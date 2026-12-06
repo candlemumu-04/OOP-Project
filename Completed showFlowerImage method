@@ -303,3 +303,77 @@ public class BirthProfile {
         }
     }
 
+ // Show flower image
+    public static void showFlowerImage(int month) {
+
+        String imageName;
+
+        if (month == 1) {
+            imageName = "January.jpg";
+
+        } else if (month == 2) {
+            imageName = "February.jpg";
+
+        } else if (month == 3) {
+            imageName = "March.jpg";
+
+        } else if (month == 4) {
+            imageName = "April.jpg";
+
+        } else if (month == 5) {
+            imageName = "May.jpg";
+
+        } else if (month == 6) {
+            imageName = "June.jpg";
+
+        } else if (month == 7) {
+            imageName = "July.jpg";
+
+        } else if (month == 8) {
+            imageName = "August.jpg";
+
+        } else if (month == 9) {
+            imageName = "September.jpg";
+
+        } else if (month == 10) {
+            imageName = "October.jpg";
+
+        } else if (month == 11) {
+            imageName = "November.jpg";
+
+        } else {
+            imageName = "December.jpg";
+        }
+
+        // Load image
+        ImageIcon icon =
+                new ImageIcon("images/" + imageName);
+
+        // Check if image exists
+        if (icon.getIconWidth() == -1) {
+
+            JOptionPane.showMessageDialog(
+                    null,
+                    "Image not found: " + imageName
+            );
+
+            return;
+        }
+
+        // Resize image
+        Image image = icon.getImage();
+
+        Image resizedImage =
+                image.getScaledInstance(
+                        230,
+                        260,
+                        Image.SCALE_SMOOTH
+                );
+
+        // Display image
+        flowerImageLabel.setIcon(
+                new ImageIcon(resizedImage)
+        );
+    }
+}
+
