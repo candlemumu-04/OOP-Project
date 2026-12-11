@@ -309,54 +309,51 @@ public class BirthProfile {
         String imageName;
 
         if (month == 1) {
-            imageName = "January.jpeg";
+            imageName = "January.jpg";
 
         } else if (month == 2) {
-            imageName = "February.jpeg";
+            imageName = "February.jpg";
 
         } else if (month == 3) {
-            imageName = "March.jpeg";
+            imageName = "March.jpg";
 
         } else if (month == 4) {
-            imageName = "April.jpeg";
+            imageName = "April.jpg";
 
         } else if (month == 5) {
-            imageName = "May.jpeg";
+            imageName = "May.jpg";
 
         } else if (month == 6) {
-            imageName = "June.jpeg";
+            imageName = "June.jpg";
 
         } else if (month == 7) {
-            imageName = "July.jpeg";
+            imageName = "July.jpg";
 
         } else if (month == 8) {
-            imageName = "August.jpeg";
+            imageName = "August.jpg";
 
         } else if (month == 9) {
-            imageName = "September.jpeg";
+            imageName = "September.jpg";
 
         } else if (month == 10) {
-            imageName = "October.jpeg";
+            imageName = "October.jpg";
 
         } else if (month == 11) {
-            imageName = "November.jpeg";
+            imageName = "November.jpg";
 
         } else {
-            imageName = "December.jpeg";
+            imageName = "December.jpg";
         }
 
         // Load image
-        ImageIcon icon =
-                new ImageIcon("images/" + imageName);
+       java.net.URL imageURL =
+                BirthProfile.class.getResource("/images/" + imageName);
 
-        // Check if image exists
-        if (icon.getIconWidth() == -1) {
-
+        if (imageURL == null) {
             JOptionPane.showMessageDialog(
                     null,
                     "Image not found: " + imageName
             );
-
             return;
         }
 
